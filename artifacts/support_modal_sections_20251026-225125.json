@@ -1,0 +1,29 @@
+{
+  "test": "test_support_modal_has_all_sections",
+  "url": "https://www.arkadium.com/?modal=support",
+  "required_sections": [
+    "Chat with us",
+    "FAQs",
+    "Contact support",
+    "WhatsApp"
+  ],
+  "observed": [
+    {
+      "testid": "support-chat-with-us-title",
+      "text": "Chat with us"
+    },
+    {
+      "testid": "support-faqs-title",
+      "text": "FAQs"
+    },
+    {
+      "testid": "support-contact-support-title",
+      "text": "Contact support"
+    },
+    {
+      "testid": "support-whatsapp-title",
+      "text": "WhatsApp"
+    }
+  ],
+  "timestamp": "20251026-225125"
+}

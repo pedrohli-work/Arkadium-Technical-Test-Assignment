@@ -1,0 +1,11 @@
+{
+  "test": "test_search_lists_category",
+  "mode": "fallback",
+  "category": "Crosswords",
+  "url": "https://www.arkadium.com/search/crosswords/",
+  "suggestions_count": 1,
+  "suggestions": [
+    "View Privacy Policy"
+  ],
+  "timestamp": "20251026-225226"
+}

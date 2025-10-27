@@ -1,0 +1,23 @@
+# ----------------------------------------------------------------------
+# Dependency lock for Arkadium Automated Testing (Playwright + Pytest)
+#
+# Core test runner and plugins:
+#   pytest          : main test framework
+#   pytest-xdist    : optional parallel execution
+#   pytest-html     : HTML reporting support
+#   allure-pytest   : Allure reporting plugin
+#
+# Environment and automation:
+#   python-dotenv   : load configuration from .env
+#   playwright      : browser automation engine (install browsers via:
+#                     `npx playwright install --with-deps`)
+#
+# Versions pinned for CI reproducibility.
+# ----------------------------------------------------------------------
+
+pytest==8.3.3
+pytest-xdist==3.6.1
+pytest-html==4.1.1
+allure-pytest==2.13.5
+python-dotenv==1.0.1
+playwright==1.47.0

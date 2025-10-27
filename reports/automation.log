@@ -1,0 +1,9 @@
+2025-10-26 22:53:28 | INFO | ui.pages.base_page | [NAV] https://www.arkadium.com/
+2025-10-26 22:53:28 | DEBUG | ui | wait_for_network_idle(timeout=600)
+2025-10-26 22:53:29 | DEBUG | ui | Network idle not reached within 600 ms (continuing): Timeout 600ms exceeded.
+=========================== logs ===========================
+"load" event fired
+============================================================
+2025-10-26 22:53:33 | INFO | ui.pages.best_page | [BEST] Primary grid titles: 23
+2025-10-26 22:53:33 | INFO | ui.pages.base_page | [ARTIFACT] Saved JSON: artifacts/best_games.json (count=23)
+2025-10-26 22:53:33 | INFO | ui.pages.base_page | [ARTIFACT] Saved screenshot: artifacts/best_section.png
